@@ -52,9 +52,5 @@ Busco minha primeira oportunidade na área, criando projetos, estudando todos os
 ## 🐍 Contribuições
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/webster-oss/webster-oss/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/webster-oss/webster-oss/output/github-snake.svg" />
-    <img alt="Animação da cobrinha comendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/webster-oss/webster-oss/output/github-snake.svg" width="100%" />
-  </picture>
+  <img alt="Animação da cobrinha comendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/webster-oss/webster-oss/output/github-contribution-grid-snake.svg" width="100%" />
 </p>
