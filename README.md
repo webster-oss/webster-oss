@@ -5,16 +5,19 @@
 </p>
 
 <p align="center">
-  <strong>Dev Front-End apaixonado por tecnologia</strong><br />
-  Redes e infraestrutura de TI&nbsp;|&nbsp;Windows Server&nbsp;|&nbsp;Cibersegurança
+  <strong>Infraestrutura e Redes de TI</strong><br />
+  OPNsense&nbsp;|&nbsp;Linux/Windows Server&nbsp;|&nbsp;Samba&nbsp;|&nbsp;Cibersegurança
 </p>
 
 ---
 
 ## 🚀 Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e apaixonado pelo desenvolvimento Front-End.  
-Busco minha primeira oportunidade na área, criando projetos, estudando todos os dias e evoluindo meus conhecimentos em tecnologia e desenvolvimento web.
+Atuo com **infraestrutura e suporte de TI**, sendo responsável pela administração de rede no meu ambiente de trabalho: firewall **OPNsense**, IDS/IPS, monitoramento de tráfego, servidores **Windows e Linux**, compartilhamentos **Samba** com controle de permissões e suporte a sistemas de PDV.
+
+Na prática, já identifiquei e tratei gargalos de rede, permissões desorganizadas e computadores lentos que prejudicavam a operação. Meu foco de evolução é **redes e cibersegurança**, rumo a Analista de Redes Júnior.
+
+Sou estudante de **Análise e Desenvolvimento de Sistemas no IESB** (conclusão prevista para junho de 2027), com certificações Cisco Networking Academy em cibersegurança e base em HTML5, CSS3, JavaScript, Git/GitHub, Python e Figma. Aqui compartilho estudos e laboratórios de redes e segurança.
 
 ---
 
