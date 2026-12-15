@@ -37,6 +37,8 @@ Busco minha primeira oportunidade na área, criando projetos, estudando todos os
 - **[Forno da Maria](https://github.com/webster-oss/forno-da-maria)** — Projeto acadêmico IESB: site de padaria em Django com catálogo, carrinho, pedidos e relatório técnico.
 - **[Cafeteria Tia Rosa](https://github.com/webster-oss/cafeteria-tia-rosa)** — Projeto em Python.
 - **[Projeto-Site](https://github.com/webster-oss/Projeto-Site)** — Projeto de site com CSS.
+- **[Redes e Infraestrutura](https://github.com/webster-oss/redes-e-infraestrutura)** — Estudos e laboratórios de TCP/IP, sub-redes, Windows Server, DNS, DHCP e diagnóstico de rede.
+- **[Cibersegurança Lab](https://github.com/webster-oss/ciberseguranca-lab)** — Guias defensivos sobre senhas/MFA, phishing, hardening do Windows e backup, com scripts de auditoria.
 
 ---
 
