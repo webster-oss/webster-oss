@@ -39,6 +39,8 @@ Busco minha primeira oportunidade na área, criando projetos, estudando todos os
 - **[Projeto-Site](https://github.com/webster-oss/Projeto-Site)** — Projeto de site com CSS.
 - **[Redes e Infraestrutura](https://github.com/webster-oss/redes-e-infraestrutura)** — Estudos e laboratórios de TCP/IP, sub-redes, Windows Server, DNS, DHCP e diagnóstico de rede.
 - **[Cibersegurança Lab](https://github.com/webster-oss/ciberseguranca-lab)** — Guias defensivos sobre senhas/MFA, phishing, hardening do Windows e backup, com scripts de auditoria.
+- **[TCP/IP e Gargalos de Rede](https://github.com/webster-oss/tcp-ip-e-gargalos-de-rede)** — Latência, jitter, perda, bufferbloat e diagnóstico de rede lenta, com laboratório iperf3.
+- **[Ubuntu com Samba para Windows](https://github.com/webster-oss/ubuntu-samba-windows)** — Compartilhamento de arquivos SMB entre Ubuntu e Windows, com configuração, segurança e troubleshooting.
 
 ---
 
